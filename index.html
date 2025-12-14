@@ -4,18 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Car open World</title>
+    <title>S T Y L I S H // C A R</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- Import Map for Three.js -->
-    <script type="importmap">
-        {
-            "imports": {
-                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
-                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
-            }
-        }
-    </script>
 </head>
 
 <body>
@@ -28,11 +18,11 @@
         <footer>
             <div class="stat">
                 <span class="label">SPEED</span>
-                <span class="value">320 KM/H</span>
+                <span class="value" id="speed-val">0 KM/H</span>
             </div>
             <div class="stat">
                 <span class="label">ACCEL</span>
-                <span class="value">2.4 S</span>
+                <span class="value" id="accel-val">2.4 S</span>
             </div>
             <div class="stat">
                 <span class="label">ENGINE</span>
@@ -48,7 +38,13 @@
 
     <canvas id="canvas"></canvas>
 
-    <script type="module" src="script.js"></script>
+    <!-- Load Three.js as Global Scripts (for file:// support) -->
+    <!-- Using r140 which supports global script tags for OrbitControls -->
+    <script src="https://unpkg.com/three@0.140.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.140.0/examples/js/controls/OrbitControls.js"></script>
+
+    <!-- Main Logic -->
+    <script src="script.js"></script>
 </body>
 
 </html>
