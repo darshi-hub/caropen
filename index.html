@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car open World</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="ui-overlay">
+        <header>
+            <h1>AVANT-GARDE</h1>
+            <p>CONCEPT VEHICLE 01</p>
+        </header>
+
+        <footer>
+            <div class="stat">
+                <span class="label">SPEED</span>
+                <span class="value">320 KM/H</span>
+            </div>
+            <div class="stat">
+                <span class="label">ACCEL</span>
+                <span class="value">2.4 S</span>
+            </div>
+            <div class="stat">
+                <span class="label">ENGINE</span>
+                <span class="value">ELECTRIC</span>
+            </div>
+        </footer>
+
+        <div id="loader">
+            <div class="spinner"></div>
+            <p>INITIALIZING SYSTEMS...</p>
+        </div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
